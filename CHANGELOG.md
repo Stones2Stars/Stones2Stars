@@ -2,6 +2,16 @@
 
 
 
+## v1.BETA.434 - 2026-12-05
+
+
+
+### All Changes
+
+- Merge pull request [#620](https://github.com/stones2stars/S2S/issues/620) from Stones2Stars/fix/selection-group-owner-pathing-crash (flabbert)
+- Path hover reads the AI-pathing setting through the group's head unit (flabbert)
+
+
 ## v1.BETA.433 - 2026-10-27
 
 
