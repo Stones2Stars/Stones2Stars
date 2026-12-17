@@ -2,6 +2,41 @@
 
 
 
+## v1.BETA.437 - 2026-12-18
+
+### AI
+
+- a retreating unit tries the closest city first(flabbert)
+- a unit looks for something to attack before working out its reach(flabbert)
+- four remembered answers that could be wrong(flabbert)
+- matching units to jobs asks once what a unit does to the capital(flabbert)
+- a ship is told at once when it cannot reach a place(flabbert)
+- a unit looking for a fort starts from the player's forts(flabbert)
+- guarding a city asks the quick questions first(flabbert)
+- workers and healers stop searching paths that cannot be the best one(flabbert)
+- a city bids once for each unit order, and a losing bid gets no path search(flabbert)
+- five loops stop doing work that cannot change the answer(flabbert)
+### Logs
+
+- every run of an AI loop is written to AiLoops.log(flabbert)
+
+
+### All Changes
+
+- Merge pull request [#630](https://github.com/stones2stars/S2S/issues/630) from Stones2Stars/perf/ai-loop-trace-and-first-cuts (flabbert)
+- AI: a retreating unit tries the closest city first (flabbert)
+- AI: a unit looks for something to attack before working out its reach (flabbert)
+- AI: four remembered answers that could be wrong (flabbert)
+- AI: matching units to jobs asks once what a unit does to the capital (flabbert)
+- AI: a ship is told at once when it cannot reach a place (flabbert)
+- AI: a unit looking for a fort starts from the player's forts (flabbert)
+- AI: guarding a city asks the quick questions first (flabbert)
+- AI: workers and healers stop searching paths that cannot be the best one (flabbert)
+- AI: a city bids once for each unit order, and a losing bid gets no path search (flabbert)
+- AI: five loops stop doing work that cannot change the answer (flabbert)
+- Logs: every run of an AI loop is written to AiLoops.log (flabbert)
+
+
 ## v1.BETA.436 - 2026-12-17
 
 ### Actions
