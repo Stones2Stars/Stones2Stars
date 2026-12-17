@@ -2,6 +2,197 @@
 
 
 
+## v1.BETA.436 - 2026-12-17
+
+### Actions
+
+- the per-turn pass, feature destroy and the entered-city promotion apply through CvVerbs::apply(flabbert)
+- one action object and one dispatch for every plane; an event happens only where it can land(flabbert)
+### Buildings
+
+- a building keeps working when its city shrinks(flabbert)
+### Conditions
+
+- {IS_OWNED: self} and {HAS_RELIGION: religion}; events stop restating placement rules(flabbert)
+- register the event predicates json §3.5 specs(flabbert)
+### Docs
+
+- the event port plan lists only what is left after the port(flabbert)
+- the XML to JSON curator is no longer live, and the JSON is edited directly(flabbert)
+- defying a resolution is [#627](https://github.com/stones2stars/S2S/issues/627), and civilization triggers leave the port plan(flabbert)
+- a corporation's founding and events are triggers on the corporation(flabbert)
+- the quest application count is tracked in [#625](https://github.com/stones2stars/S2S/issues/625)(flabbert)
+- obsolete XML is archived, and the XML to JSON curator is retired(flabbert)
+- ending another event or quest is not event-port work(flabbert)
+- game-speed scaling of event grants is tracked outside the port(flabbert)
+- a status is a buff or debuff that carries its own size(flabbert)
+- golden age, anarchy and the cooldowns belong on the player's status store, and a timed buff carries its size(flabbert)
+- event isHuman branches port as they stand, with IS_HUMAN(flabbert)
+- events use existing predicates; TREASURY is the accumulated gold(flabbert)
+- sort the legacy triggers and spec event weight, comebacks and quest triggers(flabbert)
+- spec the event entity, how an event is chosen, and named targets(flabbert)
+- spec choices, fires, quests, target and newCivilization for the event port(flabbert)
+- json-data-migration is a dead branch; pre-rework branches are not a source of work(flabbert)
+### Events
+
+- Harry Potter's libraries are built(flabbert)
+- the legacy per-city event list, event anger and event commerce are gone(flabbert)
+- the Rabbi's works reach abroad, and they are always Jewish(flabbert)
+- oil can be struck again(flabbert)
+- losing a ship happens to that ship, and Tsunami is gone(flabbert)
+- categories are event loops, and the random event is one of them(flabbert)
+- a share of a city's population, and research into a named tech, now land(flabbert)
+- the largest cities are picked by the population rank the engine already keeps(flabbert)
+- an action can reach the nearest or largest of a kind, and Super Virus hits only the cities near it(flabbert)
+- a value left on a building group lands on each building in it, and building choices show their picture(flabbert)
+- a spread can reach as many cities as the map has players(flabbert)
+- the no-nukes ban is a policy every empire holds, apart from the game option(flabbert)
+- a grant can name its unit or building by tags, and a count can scale(flabbert)
+- an event can target another player's city, and a quest follows its target(flabbert)
+- `destroy: self` disbands the unit or city the event happens on(flabbert)
+- a context holds only what the event involves, city and plot included(flabbert)
+- a granted status, experience and espionage land, and Civil War waits for revolutions(flabbert)
+- impassable ground is read from its fold set, terrains and features(flabbert)
+- barbarian uprisings, pirates and mercenaries spawn their units(flabbert)
+- conditions read net happiness and health, the treasury, a unit's experience and level, and a city's religions(flabbert)
+- a follow-up reaches the other player, and a fire carries its whole context(flabbert)
+- an event finds its counterpart, religion and unit, and reads them(flabbert)
+- a property's triggers fire in each city by its value there(flabbert)
+- quests run, a count bound can be a token, a building's choices fire(flabbert)
+- a random event fires each turn, the AI answers its choices, an event counts once it is over(flabbert)
+- values an event leaves land in the game, the choice popup and hover match the legacy look(flabbert)
+- a choice's hover shows what it does; a fires happens where it fired(flabbert)
+- offer a fired event's choices and apply the player's pick(flabbert)
+- an event happens on a plot of a city's vicinity; the eval context names its target(flabbert)
+- set an event off by hand through the trigger engine(flabbert)
+- restore CvPlayer's EXE-bound AI_chooseEvent slot; fix the boot check under a hardened shell(flabbert)
+- load events from JSON and cut the legacy event machinery(flabbert)
+- author the remaining random events and the vocabulary they need(flabbert)
+- author the legacy random events as trigger-plane JSON(flabbert)
+- the engine picks the context; conditions gain explicit kinds and the counterpart(flabbert)
+### Fires
+
+- a burning forest takes its improvement with it(flabbert)
+- paying to fight a fire costs gold again(flabbert)
+### Grants
+
+- one grammar and one applier for what is handed over once(flabbert)
+### Influenza
+
+- a city's cold can turn into a flu outbreak(flabbert)
+### Logs
+
+- an event category's pick names where it fired(flabbert)
+- a status line names the status it is about(flabbert)
+### Saves
+
+- a save from before the event cut loads again(flabbert)
+### Spawns
+
+- a unit created among its enemies lands on an empty plot nearby(flabbert)
+### Statuses
+
+- a city's unrest, and its owner's golden age and anarchy, are city statuses(flabbert)
+- every buff and debuff carries its own size, and a happiness event is one(flabbert)
+- the player's golden age, anarchy and cooldowns live on the status store, and every status ticks on the turn's steps(flabbert)
+### Tools
+
+- restore the build scripts as they were before 4d50df3ef(flabbert)
+### Triggers
+
+- the map's terrains and features run their own triggers once per game turn(flabbert)
+- a building's own construction can fire its triggers, and the achievements reward through it(flabbert)
+- parse an event's weight, text, announcement, choices and fires(flabbert)
+### Volcanoes
+
+- they rise on any flat land and die into rocky hills(flabbert)
+
+
+### All Changes
+
+- Merge pull request [#629](https://github.com/stones2stars/S2S/issues/629) from Stones2Stars/feat/425-event-port (flabbert)
+- Fires: a burning forest takes its improvement with it (flabbert)
+- Logs: an event category's pick names where it fired (flabbert)
+- Buildings: a building keeps working when its city shrinks (flabbert)
+- Events: Harry Potter's libraries are built (flabbert)
+- Fires: paying to fight a fire costs gold again (flabbert)
+- Logs: a status line names the status it is about (flabbert)
+- Woodland cycle: forest now sprouts on open land (flabbert)
+- Saves: a save from before the event cut loads again (flabbert)
+- Docs: the event port plan lists only what is left after the port (flabbert)
+- Docs: the XML to JSON curator is no longer live, and the JSON is edited directly (flabbert)
+- Docs: defying a resolution is [#627](https://github.com/stones2stars/S2S/issues/627), and civilization triggers leave the port plan (flabbert)
+- Docs: a corporation's founding and events are triggers on the corporation (flabbert)
+- Docs: the quest application count is tracked in [#625](https://github.com/stones2stars/S2S/issues/625) (flabbert)
+- Docs: obsolete XML is archived, and the XML to JSON curator is retired (flabbert)
+- Events: the legacy per-city event list, event anger and event commerce are gone (flabbert)
+- Events: the Rabbi's works reach abroad, and they are always Jewish (flabbert)
+- Volcanoes rise on hills and replace peaks; peak wonders join mountain ranges (flabbert)
+- Volcanoes: they rise on any flat land and die into rocky hills (flabbert)
+- Events: oil can be struck again (flabbert)
+- Influenza: a city's cold can turn into a flu outbreak (flabbert)
+- Events: losing a ship happens to that ship, and Tsunami is gone (flabbert)
+- Woodland cycle: forests grow, age and burn on the trigger plane (flabbert)
+- Triggers: the map's terrains and features run their own triggers once per game turn (flabbert)
+- Events: categories are event loops, and the random event is one of them (flabbert)
+- Help text: civics, traits and events name the policies they set (flabbert)
+- Docs: ending another event or quest is not event-port work (flabbert)
+- Spawns: a unit created among its enemies lands on an empty plot nearby (flabbert)
+- Triggers: a building's own construction can fire its triggers, and the achievements reward through it (flabbert)
+- Statuses: a city's unrest, and its owner's golden age and anarchy, are city statuses (flabbert)
+- Docs: game-speed scaling of event grants is tracked outside the port (flabbert)
+- Statuses: every buff and debuff carries its own size, and a happiness event is one (flabbert)
+- Docs: a status is a buff or debuff that carries its own size (flabbert)
+- Statuses: the player's golden age, anarchy and cooldowns live on the status store, and every status ticks on the turn's steps (flabbert)
+- Docs: golden age, anarchy and the cooldowns belong on the player's status store, and a timed buff carries its size (flabbert)
+- Events: a share of a city's population, and research into a named tech, now land (flabbert)
+- Events: the largest cities are picked by the population rank the engine already keeps (flabbert)
+- Events: an action can reach the nearest or largest of a kind, and Super Virus hits only the cities near it (flabbert)
+- Events: a value left on a building group lands on each building in it, and building choices show their picture (flabbert)
+- Events: a spread can reach as many cities as the map has players (flabbert)
+- Events: the no-nukes ban is a policy every empire holds, apart from the game option (flabbert)
+- Events: a grant can name its unit or building by tags, and a count can scale (flabbert)
+- Events: an event can target another player's city, and a quest follows its target (flabbert)
+- Events: `destroy: self` disbands the unit or city the event happens on (flabbert)
+- Events: a context holds only what the event involves, city and plot included (flabbert)
+- Events: a granted status, experience and espionage land, and Civil War waits for revolutions (flabbert)
+- Events: impassable ground is read from its fold set, terrains and features (flabbert)
+- Events: barbarian uprisings, pirates and mercenaries spawn their units (flabbert)
+- Events: conditions read net happiness and health, the treasury, a unit's experience and level, and a city's religions (flabbert)
+- Events: a follow-up reaches the other player, and a fire carries its whole context (flabbert)
+- Events: an event finds its counterpart, religion and unit, and reads them (flabbert)
+- Events: a property's triggers fire in each city by its value there (flabbert)
+- Events: quests run, a count bound can be a token, a building's choices fire (flabbert)
+- Events: a random event fires each turn, the AI answers its choices, an event counts once it is over (flabbert)
+- Events: values an event leaves land in the game, the choice popup and hover match the legacy look (flabbert)
+- Events: a choice's hover shows what it does; a fires happens where it fired (flabbert)
+- Actions: the per-turn pass, feature destroy and the entered-city promotion apply through CvVerbs::apply (flabbert)
+- Actions: one action object and one dispatch for every plane; an event happens only where it can land (flabbert)
+- Conditions: {IS_OWNED: self} and {HAS_RELIGION: religion}; events stop restating placement rules (flabbert)
+- Tools: restore the build scripts as they were before 4d50df3ef (flabbert)
+- Conditions: register the event predicates json §3.5 specs (flabbert)
+- Grants: one grammar and one applier for what is handed over once (flabbert)
+- Events: offer a fired event's choices and apply the player's pick (flabbert)
+- Events: an event happens on a plot of a city's vicinity; the eval context names its target (flabbert)
+- Events: set an event off by hand through the trigger engine (flabbert)
+- Events: restore CvPlayer's EXE-bound AI_chooseEvent slot; fix the boot check under a hardened shell (flabbert)
+- Triggers: parse an event's weight, text, announcement, choices and fires (flabbert)
+- Events: load events from JSON and cut the legacy event machinery (flabbert)
+- Events: author the remaining random events and the vocabulary they need (flabbert)
+- Building groups: generalize special buildings into optional groups (flabbert)
+- World sizes: rename defaultPlayers to defaultPlayerCount (flabbert)
+- Events: author the legacy random events as trigger-plane JSON (flabbert)
+- Events: the engine picks the context; conditions gain explicit kinds and the counterpart (flabbert)
+- Docs: event isHuman branches port as they stand, with IS_HUMAN (flabbert)
+- Docs: events use existing predicates; TREASURY is the accumulated gold (flabbert)
+- Docs: sort the legacy triggers and spec event weight, comebacks and quest triggers (flabbert)
+- Docs: spec the event entity, how an event is chosen, and named targets (flabbert)
+- Docs: spec choices, fires, quests, target and newCivilization for the event port (flabbert)
+- Merge pull request [#621](https://github.com/stones2stars/S2S/issues/621) from Stones2Stars/fix/broker-cleanup-skip-and-dead-traces (flabbert)
+- Contract cleanup no longer skips the request after an erased one (flabbert)
+- Docs: json-data-migration is a dead branch; pre-rework branches are not a source of work (flabbert)
+
+
 ## v1.BETA.434 - 2026-12-05
 
 
